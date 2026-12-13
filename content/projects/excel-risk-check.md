@@ -1,12 +1,11 @@
 ---
 title: Excel Risk Check
 page: full
-status: live
+status: retired
 shipped: 2025-12-29
-summary: "Scores an Excel workbook for formula errors, broken references and hidden risk before it goes to someone who will trust it. Free, for finance teams and analysts."
-live_url: https://excelriskcheck.com
+summary: "Scored an Excel workbook for formula errors, broken references and hidden risk before it went to someone who would trust it. Free, for finance teams and analysts. Taken offline in December 2026."
 stack: Python analysis engine and API (FastAPI), Next.js app, Astro marketing site, Postgres, Stripe, Cloud Run
-featured: true
+featured: false
 image:
   src: /projects/excel-risk-check.jpg
   alt: The Excel Risk Check home page with its upload box
@@ -14,15 +13,15 @@ metric:
   value: "58"
   label: clicks from Google search in October 2026
   as_of: 2026-10
-links:
-  - label: Open the app
-    href: https://app.excelriskcheck.com
 ---
 
 Spreadsheets carry real money and almost nobody checks them before sending.
-Excel Risk Check runs a fixed, auditable rule set over a workbook and returns
-a 0–100 risk score with the cell location of every finding. No model guesses
-at your numbers; every result traces back to a rule.
+Excel Risk Check ran a fixed, auditable rule set over a workbook and returned
+a 0–100 risk score with the cell location of every finding. No model guessed
+at your numbers; every result traced back to a rule.
+
+It was taken offline in December 2026. The app, the API and its listing are
+gone, and excelriskcheck.com no longer exists.
 
 ## Ship log
 
