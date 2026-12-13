@@ -5,7 +5,8 @@ import { getFullProjects } from "@/lib/content";
 
 export default function Home() {
   // Newest ships first: getFullProjects is ordered by the latest ship log entry.
-  const newest = getFullProjects().slice(0, 3);
+  // Retired projects are left out because the intro promises everything here can be opened.
+  const newest = getFullProjects().filter((project) => project.status !== "retired").slice(0, 3);
 
   return (
     <PageShell>
