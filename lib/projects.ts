@@ -414,9 +414,9 @@ export const projects: Project[] = [
     slug: "excel-risk-check",
     section: "demo",
     name: "Excel Risk Check",
-    tagline: "API-first spreadsheet analysis. The most shipped product in the catalog.",
-    status: "Functional — the most 'launched' project",
-    statusColor: "ember",
+    tagline: "API-first spreadsheet analysis. Taken offline in December 2026.",
+    status: "Retired — offline since December 2026",
+    statusColor: "stone",
     metaDescription:
       "Excel Risk Check is an API-first spreadsheet analysis tool that evaluates structural health — circular references, formula complexity, hidden risks — before they break in production.",
     problem:
@@ -424,7 +424,7 @@ export const projects: Project[] = [
     build:
       "Upload a spreadsheet. The API analyzes it for structural risks: circular references, volatile functions, external dependencies, formula complexity, hidden sheets, data validation gaps, and more. Returns a risk assessment with severity levels, specific cell references, and remediation suggestions. Designed as an API-first service that can be integrated into workflows, CI/CD pipelines, or used standalone.",
     differentiator:
-      "It's not a linter — it's a risk assessor. It doesn't just find errors, it evaluates the structural health of a workbook and tells you what's going to break before it breaks. API-first means it plugs into existing workflows rather than requiring users to learn a new tool. And it actually works — this is the most shipped, most complete project in the catalog.",
+      "It's not a linter — it's a risk assessor. It doesn't just find errors, it evaluates the structural health of a workbook and tells you what's going to break before it breaks. API-first meant it plugged into existing workflows rather than requiring users to learn a new tool. It was the most shipped, most complete project in the catalog until it was taken offline in December 2026.",
     techStack: [
       { label: "Languages", items: ["Python"] },
       { label: "Backend", items: ["API-first architecture"] },
@@ -439,18 +439,8 @@ export const projects: Project[] = [
       { label: "Infrastructure", items: ["Cloud deployment"] },
     ],
     techTagsPreview: ["Python", "Claude", "API-first"],
-    actions: [
-      {
-        label: "Try It",
-        href: "https://excelriskcheck.com/",
-        variant: "primary",
-      },
-      {
-        label: "API Docs",
-        href: "https://rapidapi.com/excelriskcheck/api/excel-risk-check",
-        variant: "secondary",
-      },
-    ],
+    // Retired: excelriskcheck.com and the RapidAPI listing are gone, so there is nothing to link to.
+    actions: [],
     flavor: {
       accent: "#E8553A",
       heroMotif: "spreadsheet",

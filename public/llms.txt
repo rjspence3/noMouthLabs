@@ -64,9 +64,8 @@ No Mouth Labs (nomouthlabs.com) is Rob's portfolio of shipped AI experiments. Th
 - Tech: Python, FastAPI, SegFormer, Google Cloud
 
 **Excel Risk Check**
-- Description: API-first spreadsheet risk assessment. Analyzes workbooks for circular references, volatile functions, external dependencies, formula complexity, hidden sheets. Returns severity levels, cell references, and remediation suggestions. The most shipped, most complete project in the catalog.
-- Live URL: https://excelriskcheck.com/
-- API Docs: https://rapidapi.com/excelriskcheck/api/excel-risk-check
+- Description: API-first spreadsheet risk assessment. Analyzes workbooks for circular references, volatile functions, external dependencies, formula complexity, hidden sheets. Returns severity levels, cell references, and remediation suggestions.
+- Status: Retired. Taken offline in December 2026; excelriskcheck.com and the API listing no longer exist.
 - GitHub: (private)
 - Category: demo
 - Tech: Python, Claude API, API-first architecture
